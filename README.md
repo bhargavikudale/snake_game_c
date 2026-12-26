@@ -22,12 +22,17 @@ This project recreates the classic Snake Game in a Windows console. The player c
 
 🎯 Controls
 
-Key| Action
-W| Move Up
-A| Move Left
-S| Move Down
-D| Move Right
-X| Exit Game
+Key & Action
+
+W   = Move Up
+
+A   = Move Left
+
+S   = Move Down
+
+D   = Move Right
+
+X   = Exit Game
 
 🛠️ Technologies Used
 
