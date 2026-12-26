@@ -4,7 +4,7 @@ A classic console-based Snake Game developed using C programming and MinGW GCC.
 
 🎮 Game Preview
 
-![snake_game_c] (game_preview.png)
+![Snake Game](game_preview.png)
 
 📌 About the Project
 
